@@ -144,8 +144,8 @@ Troubleshoot failures: check test isolation → verify mocks → fix implementat
 
 ```
 agents/          — 30 specialized subagents
-skills/          — 121 workflow skills and domain knowledge
-commands/        — 62 slash commands
+skills/          — 124 workflow skills and domain knowledge
+commands/        — 63 slash commands
 hooks/           — Trigger-based automations
 rules/           — Always-follow guidelines (common + per-language)
 scripts/         — Cross-platform Node.js utilities
