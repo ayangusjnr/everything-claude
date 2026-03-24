@@ -149,7 +149,7 @@ if [[ -d "$SKILLS_DIR" ]]; then
     warn "$missing_skills ECC skills missing from $SKILLS_DIR (install via ECC installer or npx skills)"
   fi
 else
-  warn "Skills directory missing ($SKILLS_DIR) — Codex reads skills from ~/.agents/skills/"
+  warn "Skills directory missing ($SKILLS_DIR) — install via ECC installer or npx skills"
 fi
 
 if [[ -f "$PROMPTS_DIR/ecc-prompts-manifest.txt" ]]; then

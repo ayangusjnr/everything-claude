@@ -203,10 +203,9 @@ else
   fi
 fi
 
-# Skills are NOT synced here — Codex CLI reads them natively from
+# Skills are NOT synced here — Codex CLI reads directly from
 # ~/.agents/skills/ (installed by ECC installer / npx skills).
-# Copying to ~/.codex/skills/ was redundant since both paths resolve
-# to the same skill set.
+# Copying into ~/.codex/skills/ was unnecessary.
 
 log "Generating prompt files from ECC commands"
 run_or_echo "mkdir -p \"$PROMPTS_DEST\""
